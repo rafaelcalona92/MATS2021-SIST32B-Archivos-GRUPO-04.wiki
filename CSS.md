@@ -1,0 +1,1 @@
+Los diseñadores y programadores han decido del diseño del programa. 
